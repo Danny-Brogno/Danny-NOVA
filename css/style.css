@@ -1,0 +1,1163 @@
+:root {
+  --normal-black: #000;
+  --normal-white: #FFF;
+  --roman-red: #CD0000;
+  --scottish-blue: #0065bd;
+  --eleganBlue: #427ed1;
+  --lighter-blue: #4c8be0;
+  --darker-yellow: #ffaf00;
+  --coral-red: #FF7F50;
+  --emerald-green: #00C957;
+  --slate-blue: #7171C6;
+  --medium-purple: #8968CD;
+  --midnight-blue: #191970;
+  --aqua: #00FFFF;
+  --ruby-red: #e0115f;
+  --scarlet-red: #ff2400;
+  --JavaScript-yellow: #F5D733;
+  --light-grey: rgb(113, 113, 113);
+  --elegant-grey: rgb(49, 44, 36);
+  --dark-grey: rgb(27, 31, 36);
+  --background: #1b1f24;
+  --cool-grey: #3e3e3e;
+  --pearl-white: #E9DCC9;
+}
+
+/* DEFAULT CLASSES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  font-family: 'Roboto';
+  background-color: var(--normal-black);
+  color: var(--normal-white);
+  height:100%;
+  width: 100%;
+}
+
+/* ALL PURPOSE CLASSES */
+
+.flex {
+  display: flex;
+}
+
+.justify-space-around {
+  justify-content: space-around;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.blur {
+  filter: blur(8px);
+}
+
+.justify-space-around {
+  justify-content: space-around;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.hide {
+  display: none;
+}
+
+.blur {
+  filter: blur(8px);
+}
+
+.margin-top-5-em {
+  margin-top: 5em;
+}
+
+.margin-top-10-em {
+  margin-top: 10em;
+}
+
+.margin-bottom-5-em {
+  margin-bottom: 5em;
+}
+
+.margin-bottom-10-em {
+  margin-bottom: 10em;
+}
+
+.position-relative {
+  position: relative;
+}
+
+/* ALL PURPOSE CLASSES END */
+
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+/* ------------------------------------------- */
+
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+/* NAVBAR START */
+
+nav {
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  height:100px;
+  min-height: 100px;
+  width: 100%;
+}
+
+nav section:first-of-type {
+  width:90%;
+  height:100%;
+  margin:0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* LEFT SIDE OF NAVBAR */
+nav section:first-of-type #left-nav {
+  width: 60%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+nav section:first-of-type #left-nav h2 {
+  font-size: 2em;
+}
+
+/* RIGHT SIDE OF NAVBAR */
+nav section:first-of-type #right-nav {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav section:first-of-type #right-nav li a {
+  padding:0.4em 1.7em;
+  border:1px solid var(--light-grey);
+  background-color: var(--elegant-grey);
+  border-radius: 2px;
+  font-size: 1.2em;
+  font-weight: 200;
+}
+
+.menu-on {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-start;
+  height: 500px;
+  width: 200px;
+  background-color: var(--normal-white);
+  border-radius: 10px;
+  z-index: 100;
+}
+
+.menu-off {
+  margin-top: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+#invisible-burger {
+  display: none;
+}
+
+.menu-down {
+  position: absolute;
+  top:2.5em;
+  right:0;
+}
+
+.burger-stays-in-place {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+/* NAVBAR END */
+
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+
+/* HOMEPAGE START */
+/* HOMEPAGE START */
+/* HOMEPAGE START */
+/* HOMEPAGE START */
+/* HOMEPAGE START */
+
+main#main-homepage {
+  height:100vh;
+  width:100%;
+  background-image:url(../img/hero-image.jpg);
+  background-position: top;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 10;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main section#homepage-jumbotron {
+  padding-top:100px;
+  width:90%;
+  height:100%;
+  margin:0 auto;
+}
+
+main section#homepage-jumbotron div.jumbotron-container {
+  width:100%;
+  height: 100%;
+  display: flex;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left {
+  width:50%;
+  height:100%;
+  display: flex;
+  flex-direction: column;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-right {
+  width:50%;
+  height:100%;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .top {
+  height:40%;
+  width:100%;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .bottom {
+  height:60%;
+  width:100%;
+  margin:0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .bottom .btn a {
+  color: var(--normal-black);
+  background-color: var(--normal-white);
+  padding: 1em 3em;
+  border-radius: 2px;
+  font-weight: bold;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .bottom .title h1 {
+  font-size: 3.3em;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .bottom .paragraph {
+  width:75%;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .bottom .paragraph p {
+  line-height: 1.3em;
+  font-size: 1.4em;
+}
+
+main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .bottom .paragraph p:last-of-type {
+  margin-top: 1.3em;
+}
+
+/* HOMEPAGE END */
+/* HOMEPAGE END */
+/* HOMEPAGE END */
+/* HOMEPAGE END */
+/* HOMEPAGE END */
+
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+/* -------------------------------------------- */
+
+/* PORTFOLIO PAGE START */
+/* PORTFOLIO PAGE START */
+/* PORTFOLIO PAGE START */
+/* PORTFOLIO PAGE START */
+/* PORTFOLIO PAGE START */
+
+main#main-portfolio {
+  background-color: var(--dark-grey);
+  height:100vh;
+  width:100vw;
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top:5em;
+}
+
+.portfolio-container {
+  display:flex;
+  flex-wrap: wrap;
+  width:80%;
+  height:70%;
+  margin:inherit auto;
+}
+
+.portfolio-container .firstLine,
+.portfolio-container .secondLine {
+  width: 100%;
+  height: 50%;
+  display:flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.portfolio-container .firstLine {
+  margin-bottom: 20px;
+}
+
+.portfolio-container .box {
+  width: calc((100% / 4) - 20px);
+  margin: 0px 10px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.portfolio-container .box img {
+  width:100%;
+  height:100%;
+}
+
+/* PORTFOLIO PAGE END */
+/* PORTFOLIO PAGE END */
+/* PORTFOLIO PAGE END */
+/* PORTFOLIO PAGE END */
+/* PORTFOLIO PAGE END */
+
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+
+/* SERVICES PAGE START */
+/* SERVICES PAGE START */
+/* SERVICES PAGE START */
+/* SERVICES PAGE START */
+/* SERVICES PAGE START */
+
+#main-services {
+  height:100vh;
+  width: 100vw;
+  padding-top:5em;
+  background-color: var(--dark-grey);
+}
+
+#main-services section {
+  width:100%;
+  height:100%;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+}
+
+/* LEFT SECTION */
+#main-services section .services-left {
+  height:100%;
+  width:30%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* THE ONLY DIV INSIDE LEFT SECTION WITH H1 */
+#main-services section .services-left div {
+  height:30%;
+  width: 100%;
+  margin:0 auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+/* THE ONLY DIV INSIDE LEFT SECTION WITH H1 */
+#main-services section .services-left div h1 {
+  font-size: 4em;
+}
+
+/* RIGHT SECTION */
+#main-services section .services-right {
+  height:100%;
+  width:70%;
+}
+
+/* WHERE THE TITLES ARE - CONTAINER */
+#main-services section .services-right .top-container {
+  height:30%;
+  width:70%;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* WHERE THE TITLES ARE - THE SUB-CONTAINERS 1 and 2 */
+#main-services section .services-right .top-container div:first-of-type,
+#main-services section .services-right .top-container div:last-of-type {
+  width:50%;
+  height:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  font-size: 1.7em;
+  padding-left:20px;
+}
+
+/* MIDDLE CONTAINER WHERE THE PARAGRAPHS ARE (and the titles of the following section) */
+#main-services section .services-right .middle-container {
+  height:10%;
+  width:70%;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* WHERE THE PARAGRAPS ARE 1 and 2*/
+#main-services section .services-right .middle-container div:first-child,
+#main-services section .services-right .middle-container div:last-child {
+  width:50%;
+  height:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding-left:20px;
+}
+
+/* CONTENT - P */
+#main-services section .services-right .middle-container p,
+#main-services section .services-right .sub-container p {
+  line-height: 20px;
+  font-size: 1.2em;
+}
+
+/* BOTTOM CONTAINER */
+#main-services section .services-right .bottom-container {
+  height:10%;
+  width:70%;
+  margin: 0 auto;
+  display: flex;
+}
+
+/* CONTENT OF BOTTOM CONTAINER */
+#main-services section .services-right .bottom-container div:first-of-type,
+#main-services section .services-right .bottom-container div:last-of-type {
+  width:50%;
+  height:100%;
+  padding-left:20px;
+  display: flex;
+  align-items: center;
+}
+
+#main-services section .services-right .bottom-container h3 {
+  font-size: 1.7em;
+}
+
+/* SUB CONTAINER */
+#main-services section .services-right .sub-container {
+  height:10%;
+  width:70%;
+  margin: 0 auto;
+  display: flex;
+}
+
+#main-services section .services-right .sub-container div:first-of-type,
+#main-services section .services-right .sub-container div:last-of-type {
+  width:50%;
+  height:100%;
+  padding-left: 20px;
+}
+
+/* BUTTON SECTION */
+#main-services section .services-right .btn-container {
+  width:70%;
+  height:20%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: flex-end;
+  padding: 20px 20px 0px 20px;
+}
+
+#main-services section .services-right .btn-container hr {
+  width:100%;
+  height:4px;
+  background-color: var(--normal-white);
+  border: none;
+}
+
+#main-services section .services-right .btn-container div a {
+  padding: 1.3em 5em;
+  background-color: var(--normal-white);
+  color:black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* SERVICES PAGE END */
+/* SERVICES PAGE END */
+/* SERVICES PAGE END */
+/* SERVICES PAGE END */
+/* SERVICES PAGE END */
+
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+
+/* ABOUT PAGE START */
+/* ABOUT PAGE START */
+/* ABOUT PAGE START */
+/* ABOUT PAGE START */
+/* ABOUT PAGE START */
+
+main#main-about {
+  height:100vh;
+  width:100vw;
+  padding-top:5em;
+  background-color: var(--dark-grey);
+}
+
+main#main-about section {
+  width:100%;
+  height:100%;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+}
+
+/* LEFT SECTION */
+main#main-about section .about-left {
+  width:40%;
+  height:60%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+main#main-about section .about-left div.top-container {
+  width:40%;
+  height:30%;
+  display: flex;
+  align-items: flex-start;
+}
+
+main#main-about section .about-left div.top-container h2 {
+  font-size: 2em;
+}
+
+main#main-about section .about-left div.bottom-container {
+  width:40%;
+  height:70%;
+}
+
+main#main-about section .about-left div.bottom-container h1 {
+  font-size: 4em;
+}
+
+/* RIGHT SECTION */
+main#main-about section .about-right {
+  width:60%;
+  height:60%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+main#main-about section .about-right .top-container {
+  width:70%;
+  height:30%;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+}
+
+main#main-about section .about-right .top-container p {
+  line-height: 1.5em;
+  width:70%;
+}
+
+main#main-about section .about-right .middle-container {
+  width:70%;
+  height:35%;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  line-height: 1.5em;
+}
+
+main#main-about section .about-right .middle-container p {
+  line-height: 1.5em;
+  width:70%;
+}
+
+main#main-about section .about-right .bottom-container {
+  width:70%;
+  height:35%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+main#main-about section .about-right .bottom-container a {
+  width:50%;
+  height: 3em;
+  background-color: var(--normal-white);
+  color:black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+/* ABOUT PAGE END */
+/* ABOUT PAGE END */
+/* ABOUT PAGE END */
+/* ABOUT PAGE END */
+/* ABOUT PAGE END */
+
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+
+/* CONTACTS PAGE START */
+/* CONTACTS PAGE START */
+/* CONTACTS PAGE START */
+/* CONTACTS PAGE START */
+/* CONTACTS PAGE START */
+
+main.contacts-container {
+  width:100vw;
+  height:100vh;
+  background-image: url(../img/contact-page-image.jpg);
+  background-position: bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 10;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+/* OVERLAY */
+main.contacts-container:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Black overlay with 60% opacity */
+  z-index: -1; /* Ensures the overlay is behind the content */
+  overflow: hidden;
+}
+
+main.contacts-container section {
+  width:60%;
+  height:70%;
+  margin: auto;
+}
+
+/* DIVIDED INTO 3 PARTS */
+
+/* PART 1 */
+main.contacts-container section .top {
+  width:100%;
+  height:15%;
+  display: flex;
+  align-items: center;
+}
+
+main.contacts-container section .top h1 {
+  letter-spacing: 3px;
+  font-weight: 400;
+  font-size: 2em;
+}
+
+/* PART 2 */
+main.contacts-container section .middle {
+  width:100%;
+  height:65%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background);
+  border-radius: 5px;
+}
+
+main.contacts-container section .middle form {
+  width:95%;
+  height:90%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+main.contacts-container section .middle form input {
+  text-transform: uppercase;
+  outline: none;
+  transition: border-color .2s;
+  color:var(--normal-white);
+}
+
+main.contacts-container section .middle form #firstName-form,
+main.contacts-container section .middle form #lastName-form,
+main.contacts-container section .middle form #email-form {
+  margin: 1em 0em;
+  background-color: transparent;
+  border: 1px solid grey;
+  padding:1em;
+}
+
+/* JUST THE EMAIL NEEDS TO HAVE MORE MARGIN FROM THE BTN BENEATH */
+main.contacts-container section .middle form #email-form {
+  margin-bottom:3em;
+}
+
+main.contacts-container section .middle form .form-submit-container {
+  width:100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+main.contacts-container section .middle form .form-submit-container input {
+  padding: 1.3em 7em;
+  color: var(--normal-black);
+  cursor: pointer;
+}
+
+main.contacts-container section .middle form label {
+  font-size: 1.2em;
+}
+
+main.contacts-container section .middle form #firstName-form:focus,
+main.contacts-container section .middle form #lastName-form:focus,
+main.contacts-container section .middle form #email-form:focus {
+  border-color: var(--normal-white);
+}
+
+/* PART 3 */
+main.contacts-container section .bottom {
+  width:100%;
+  height:20%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+main.contacts-container section .bottom ul {
+  display: flex;
+}
+
+main.contacts-container section .bottom ul li {
+  margin-right: 20px;
+}
+
+main.contacts-container section .bottom ul li:last-of-type {
+  margin:0;
+}
+
+main.contacts-container section .bottom ul li a {
+  background-color: var(--normal-white);
+  border-radius: 10px;
+  padding: 0.7em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main.contacts-container section .bottom ul li a i {
+  color: var(--normal-black);
+  font-size: 1.8em;
+}
+
+/* CONTACTS PAGE END */
+/* CONTACTS PAGE END */
+/* CONTACTS PAGE END */
+/* CONTACTS PAGE END */
+/* CONTACTS PAGE END */
+
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+/* LARGE - MEDIA QUERY START */
+
+@media screen and (max-width: 1616px) {
+  
+  nav ul {
+    width:90%;
+  }
+  
+  nav section:first-of-type {
+    justify-content: initial;
+  }
+  
+  nav section:first-of-type #left-nav {
+    width: 10%;
+  }
+  
+  nav section:first-of-type #right-nav {
+    width:90%;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  nav section:first-of-type #right-nav li {
+    margin-right: 20px;
+  }
+  
+}
+
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+/* LARGE - MEDIA QUERY END */
+
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+/* MEDIUM - MEDIA QUERY START */
+
+@media screen and (max-width: 1316px) and (max-width: 1023px) {
+
+  nav ul {
+    width:90%;
+  }
+  
+  nav section:first-of-type {
+    justify-content: initial;
+  }
+  
+  nav section:first-of-type #left-nav {
+    width: 10%;
+  }
+  
+  nav section:first-of-type #right-nav {
+    width:90%;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  nav section:first-of-type #right-nav li {
+    margin-right: 20px;
+  }
+  
+  /* PORTFOLIO */
+  
+  main#main-portfolio {
+    height:initial;
+    width:initial;
+  }
+  
+  .portfolio-container .firstLine,
+  .portfolio-container .secondLine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .portfolio-container .box {
+    height:initial;
+    width:100%;
+    padding:100px;
+    margin-bottom: 30px;
+  }
+  
+  /* ABOUT PAGE */
+  
+  main#main-about {
+    padding-top: 15em;
+  }
+  
+  main#main-about section {
+    height:initial;
+    width:90%;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  main#main-about section .about-left,
+  main#main-about section .about-left div.top-container,
+  main#main-about section .about-left div.bottom-container,
+  main#main-about section .about-right,
+  main#main-about section .about-right div.top-container,
+  main#main-about section .about-right div.middle-container,
+  main#main-about section .about-right div.bottom-container {
+    width:100%;
+    height:100%;
+    margin:0;
+    align-items: flex-start;
+  }
+  
+  main#main-about section .about-right div.middle-container,
+  main#main-about section .about-left div.bottom-container {
+    margin-bottom: 3em;
+  }
+  
+}
+
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+/* MEDIUM - MEDIA QUERY END */
+
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+/* ------------------------------------------------ */
+
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+/* SMALL - MEDIA QUERY START */
+
+@media screen and (max-width: 1024px) and (orientation: portrait) {
+  
+  /* NAVBAR IN SMARTPHONE MODE */
+  
+  nav ul {
+    width:90%;
+  }
+
+  nav section:first-of-type #left-nav {
+    width: 30%;
+    height:100%
+  }
+  
+  nav section:first-of-type #right-nav {
+    width:70%;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  nav section:first-of-type #right-nav li {
+    margin-right: 20px;
+  }
+  
+  nav section:first-of-type #right-nav li a {
+    padding: 0;
+    border: none;
+    background-color: initial;
+    border-radius: initial;
+  }
+  
+  #invisible-burger {
+    height:100%;
+    width:100%;
+    font-size: 30px;
+    display: flex;
+    color: var(--normal-white);
+    margin-right: 0;
+  }
+
+  #invisible-burger .dropdown {
+    padding: 10px;
+  }
+
+  #invisible-burger .dropdown li {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    font-size: 60%;
+    color: var(--normal-black);
+  }
+  
+  nav #right-nav li.gone {
+    display:none;
+  }
+
+  #invisible-burger .drop-links li:hover {
+    background-color: lime;
+    border-radius: 5px;
+  }
+  
+  #invisible-burger .drop-links {
+    font-size: 30px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  /* HOMEPAGE JUMBOTRON SMARTPHONE MODE */
+  
+  main #main-homepage {
+    height:100%;
+    width:100%;
+    margin-top: 3em;
+  }
+  
+  main section#homepage-jumbotron div.jumbotron-container .jumbotron-right,
+  main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .top {
+    display: none;
+  }
+  
+  main section#homepage-jumbotron div.jumbotron-container .jumbotron-left,
+  main section#homepage-jumbotron div.jumbotron-container .jumbotron-left .bottom {
+    width:100%;
+    height:100%;
+  }
+  
+  /* PORTFOLIO PAGE*/
+  /* PORTFOLIO PAGE*/
+  /* PORTFOLIO PAGE*/
+  /* PORTFOLIO PAGE*/
+  /* PORTFOLIO PAGE*/
+  
+  main#main-portfolio {
+    height:initial;
+    width:initial;
+  }
+  
+  .portfolio-container .firstLine,
+  .portfolio-container .secondLine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .portfolio-container .box {
+    height:initial;
+    width:100%;
+    padding:100px;
+    margin-bottom: 30px;
+  }
+  
+  /* ABOUT PAGE */
+  /* ABOUT PAGE */
+  /* ABOUT PAGE */
+  /* ABOUT PAGE */
+  /* ABOUT PAGE */
+  
+  main#main-about {
+    padding-top: 15em;
+  }
+  
+  main#main-about section {
+    height:initial;
+    width:90%;
+    margin:0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  main#main-about section .about-left,
+  main#main-about section .about-left div.top-container,
+  main#main-about section .about-left div.bottom-container,
+  main#main-about section .about-right,
+  main#main-about section .about-right div.top-container,
+  main#main-about section .about-right div.middle-container,
+  main#main-about section .about-right div.bottom-container {
+    width:100%;
+    height:100%;
+    margin:0;
+    align-items: flex-start;
+  }
+  
+  main#main-about section .about-right div.middle-container,
+  main#main-about section .about-left div.bottom-container {
+    margin-bottom: 3em;
+  }
+  
+  main#main-about section .about-right .top-container p,
+  main#main-about section .about-right .middle-container p {
+    width:100%;
+  }
+  
+  main#main-about section .about-right .bottom-container a {
+    width:100%;
+    margin-bottom: 3em;
+  }
+  
+  
+}
+
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
+/* SMALL - MEDIA QUERY END */
